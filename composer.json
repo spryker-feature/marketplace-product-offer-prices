@@ -7,10 +7,10 @@
     "prefer-stable": true,
     "require": {
         "php": ">=8.2",
-        "spryker-shop/price-product-volume-widget": "^1.9.0",
-        "spryker-shop/price-widget": "^1.4.0",
+        "spryker-shop/price-product-volume-widget": "^1.10.0",
+        "spryker-shop/price-widget": "^1.5.0",
         "spryker/price": "^5.9.0",
-        "spryker/price-product": "^4.52.0",
+        "spryker/price-product": "^4.53.0",
         "spryker/price-product-data-import": "^0.1.0",
         "spryker/price-product-offer": "^1.7.0",
         "spryker/price-product-offer-data-import": "^0.7.0",
@@ -23,7 +23,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202606.x-dev"
+            "dev-master": "202608.x-dev"
         }
     },
     "suggest": {
